@@ -15,7 +15,7 @@ SVG = {
    '<rect x="58" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="74" y="40" width="12" height="160" fill="#5A6472"/>' + T(80, '1. Drill the bore') +
    '<rect x="208" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="214" y="246" width="32" height="12" fill="#5A6472"/>' + T(230, '2. Clean the base') +
    '<rect x="358" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="366" y="70" width="28" height="186" fill="none" stroke="#03326E" stroke-width="2" stroke-dasharray="6 4"/>' + T(380, '3. Lower the cage') +
-   '<rect x="508" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="508" y="190" width="44" height="70" fill="#9AA3AF"/><rect x="526" y="60" width="8" height="190" style="fill:var(--cta-200)"/>' + T(530, '4. Tremie concrete') +
+   '<rect x="508" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="508" y="190" width="44" height="70" fill="#9AA3AF"/><rect x="526" y="60" width="8" height="190" fill="#F5801D"/>' + T(530, '4. Tremie concrete') +
    '<rect x="658" y="120" width="44" height="140" fill="#9AA3AF"/><rect x="644" y="104" width="72" height="20" fill="#03326E"/>' + T(680, '5. Pile and cap'),
    'Bored cast-in-situ pile sequence.'),
  'dwall': ('Diaphragm wall sequence: guide walls, excavate a panel under slurry, lower the cage, concrete by tremie, repeat panel by panel',
@@ -23,7 +23,7 @@ SVG = {
    '<rect x="50" y="108" width="14" height="24" fill="#03326E"/><rect x="96" y="108" width="14" height="24" fill="#03326E"/>' + T(80, '1. Guide walls') +
    '<rect x="200" y="120" width="70" height="140" fill="#C9E2F2" stroke="#5A6472"/><rect x="220" y="40" width="30" height="150" fill="#5A6472"/><path d="M214 190h42l-6 18h-30z" fill="#5A6472"/>' + T(235, '2. Grab under slurry') +
    '<rect x="355" y="120" width="70" height="140" fill="#C9E2F2" stroke="#5A6472"/><rect x="365" y="60" width="50" height="196" fill="none" stroke="#03326E" stroke-width="2" stroke-dasharray="6 4"/>' + T(390, '3. Lower the cage') +
-   '<rect x="510" y="120" width="70" height="140" fill="#C9E2F2" stroke="#5A6472"/><rect x="510" y="180" width="70" height="80" fill="#9AA3AF"/><rect x="541" y="60" width="8" height="180" style="fill:var(--cta-200)"/>' + T(545, '4. Tremie concrete') +
+   '<rect x="510" y="120" width="70" height="140" fill="#C9E2F2" stroke="#5A6472"/><rect x="510" y="180" width="70" height="80" fill="#9AA3AF"/><rect x="541" y="60" width="8" height="180" fill="#F5801D"/>' + T(545, '4. Tremie concrete') +
    '<rect x="640" y="120" width="40" height="140" fill="#9AA3AF" stroke="#fff"/><rect x="680" y="120" width="40" height="140" fill="#9AA3AF" stroke="#fff"/><rect x="720" y="120" width="30" height="140" fill="#C9E2F2" stroke="#5A6472"/>' + T(690, '5. Next panel'),
    'Diaphragm wall construction, panel by panel.'),
  'loadtest': ('Static pile load test: a hydraulic jack between the test pile and a steel reaction beam held down by reaction piles, with dial gauges measuring settlement',
@@ -31,14 +31,14 @@ SVG = {
    '<rect x="170" y="120" width="30" height="160" fill="#9AA3AF"/><rect x="560" y="120" width="30" height="160" fill="#9AA3AF"/>'
    '<rect x="355" y="120" width="50" height="170" fill="#7D8794"/><rect x="150" y="40" width="460" height="26" fill="#03326E"/>'
    '<rect x="178" y="66" width="14" height="54" fill="#5A6472"/><rect x="568" y="66" width="14" height="54" fill="#5A6472"/>'
-   '<rect x="360" y="70" width="40" height="44" style="fill:var(--cta-200)"/><text x="380" y="98" font-family="Montserrat,Arial" font-size="11" fill="#14213A" text-anchor="middle">Jack</text>'
+   '<rect x="360" y="70" width="40" height="44" fill="#F5801D"/><text x="380" y="98" font-family="Montserrat,Arial" font-size="11" fill="#14213A" text-anchor="middle">Jack</text>'
    '<circle cx="320" cy="112" r="9" fill="#fff" stroke="#14213A"/><circle cx="440" cy="112" r="9" fill="#fff" stroke="#14213A"/>'
    '<g font-family="Open Sans,Arial" font-size="12" fill="#14213A"><text x="380" y="30" text-anchor="middle">Reaction beam</text><text x="185" y="140" text-anchor="middle" fill="#fff">R</text><text x="575" y="140" text-anchor="middle" fill="#fff">R</text>'
    '<text x="460" y="150">Test pile</text><text x="610" y="200">Reaction piles (R)</text><text x="610" y="216">resist the uplift</text><text x="452" y="114">Dial gauges</text></g>',
    'Static load test with reaction piles.'),
  'pit': ('Low-strain pile integrity test: a small hammer taps the pile head, a sensor records the stress wave reflecting from the toe or from a defect',
    GROUND +
-   '<rect x="330" y="110" width="80" height="180" fill="#9AA3AF"/><rect x="330" y="226" width="80" height="8" style="fill:var(--cta-200)" opacity=".8"/>'
+   '<rect x="330" y="110" width="80" height="180" fill="#9AA3AF"/><rect x="330" y="226" width="80" height="8" fill="#F5801D" opacity=".8"/>'
    '<path d="M300 70l26 34" stroke="#14213A" stroke-width="5"/><rect x="286" y="56" width="22" height="16" fill="#14213A"/>'
    '<rect x="380" y="98" width="14" height="12" fill="#03326E"/><path d="M387 98v-40h150" fill="none" stroke="#03326E" stroke-width="2"/>'
    '<rect x="537" y="30" width="190" height="70" fill="#fff" stroke="#5A6472"/><path d="M547 70h30l6-22 6 30 6-8h60l6-10 6 10h40" fill="none" stroke="#03326E" stroke-width="2"/>'
@@ -57,12 +57,12 @@ SVG = {
    GROUND +
    '<rect x="90" y="120" width="16" height="140" fill="#fff" stroke="#5A6472"/><rect x="94" y="50" width="8" height="200" fill="#5A6472"/>' + T(98, '1. Drill with casing') +
    '<rect x="270" y="120" width="16" height="140" fill="#fff" stroke="#5A6472"/><rect x="276" y="70" width="4" height="186" fill="#03326E"/>' + T(278, '2. Place the bar') +
-   '<rect x="450" y="120" width="16" height="140" fill="#9AA3AF"/><rect x="456" y="70" width="4" height="186" fill="#03326E"/><path d="M480 60h-14v60" fill="none" style="stroke:var(--cta-400)" stroke-width="4"/>' + T(458, '3. Pressure grout') +
+   '<rect x="450" y="120" width="16" height="140" fill="#9AA3AF"/><rect x="456" y="70" width="4" height="186" fill="#03326E"/><path d="M480 60h-14v60" fill="none" stroke="#F5801D" stroke-width="4"/>' + T(458, '3. Pressure grout') +
    '<rect x="630" y="120" width="16" height="140" fill="#9AA3AF"/><rect x="600" y="96" width="76" height="26" fill="#03326E"/>' + T(638, '4. Connect to footing'),
    'Micro pile installation.'),
  'sheet': ('Sheet piling: a vibro hammer on a crane drives interlocking steel sheets to form a continuous wall; plan view shows the interlocks',
    GROUND +
-   '<rect x="150" y="20" width="60" height="44" style="fill:var(--cta-200)"/><rect x="176" y="0" width="8" height="20" fill="#5A6472"/>'
+   '<rect x="150" y="20" width="60" height="44" fill="#F5801D"/><rect x="176" y="0" width="8" height="20" fill="#5A6472"/>'
    '<rect x="168" y="64" width="24" height="170" fill="#5A6472"/><rect x="214" y="120" width="24" height="150" fill="#7D8794"/><rect x="240" y="120" width="24" height="150" fill="#7D8794"/>'
    '<g font-family="Open Sans,Arial" font-size="12" fill="#14213A"><text x="222" y="46">Vibro hammer</text><text x="280" y="200">Driven sheets</text><text x="470" y="40">Plan view</text></g>'
    '<path d="M450 80h40l15 30h40l15-30h40l15 30h40l15-30h40" fill="none" stroke="#03326E" stroke-width="5"/>' + T(380, 'Interlocking sheets form a continuous retaining or cut-off wall'),

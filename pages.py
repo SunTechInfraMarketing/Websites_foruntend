@@ -71,7 +71,7 @@ def home(p):
 <div class="shero__media">{media}</div><div class="shero__shade" aria-hidden="true"></div>
 <div class="wrap shero__in">{texts}</div>
 <div class="wrap shero__foot">
-<ul class="shero__facts" aria-label="Company at a glance"><li>Since {ORG['founded']}</li><li>{metric_text('professionals')} professionals</li><li>Own fleet</li><li>{listing()}</li></ul>
+<ul class="shero__facts" aria-label="Company at a glance"><li>Since {ORG['founded']}</li><li>{metric_text('professionals')} professionals</li><li>{metric_text('equipment_units')} equipment</li><li>{listing()}</li></ul>
 <ol class="shero__steps" aria-label="Highlights">{steps}</ol>
 <p class="shero__hint" aria-hidden="true">Scroll</p>
 </div></div></section>'''
@@ -86,7 +86,7 @@ def home(p):
 </div></section>
 
 <section aria-label="Company at a glance"><div class="wrap"><dl class="facts">
-<div><dt>Founded</dt><dd>{ORG['founded']}</dd></div><div><dt>Professionals</dt><dd>{metric_text('professionals')}</dd></div><div><dt>Equipment</dt><dd>Own fleet</dd></div>
+<div><dt>Founded</dt><dd>{ORG['founded']}</dd></div><div><dt>Professionals</dt><dd>{metric_text('professionals')}</dd></div><div><dt>Equipment</dt><dd>{metric_text('equipment_units')} units, own fleet</dd></div>
 <div><dt>Listed on NSE Emerge</dt><dd>2 Jul 2025 · SUNTECH</dd></div><div><dt>Management systems</dt><dd>ISO certified</dd></div></dl></div></section>
 
 <section class="sec sec--grey" aria-labelledby="solutions"><div class="wrap">
@@ -96,7 +96,7 @@ def home(p):
 <section class="sec--pmap" aria-label="Projects and where we have worked"><div class="wrap wrap--wide">{project_map(p, show=FEATURED)}</div></section>
 
 <section class="sec scale" aria-labelledby="scale"><div class="wrap">
-<h2 id="scale">Our work at scale</h2><p class="lede" style="margin-top:12px">Cumulative quantities delivered since {ORG['founded']}.</p>
+<h2 id="scale">Our work at scale</h2><p class="lede" style="margin-top:12px">What we have delivered since {ORG['founded']}, and the people and fleet behind it.</p>
 <ul class="counters">{counters}</ul>
 
 </div></section>
@@ -172,7 +172,7 @@ DIAG_PILE = '''<figure style="margin:28px 0 0"><svg viewBox="0 0 760 300" role="
 <rect x="58" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="74" y="40" width="12" height="160" fill="#5A6472"/><text x="80" y="290">1. Drill the bore</text>
 <rect x="208" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="214" y="246" width="32" height="12" fill="#5A6472"/><text x="230" y="290">2. Clean the base</text>
 <rect x="358" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="366" y="70" width="28" height="186" fill="none" stroke="#03326E" stroke-width="2" stroke-dasharray="6 4"/><text x="380" y="290">3. Lower the cage</text>
-<rect x="508" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="508" y="190" width="44" height="70" fill="#9AA3AF"/><rect x="526" y="60" width="8" height="190" style="fill:var(--cta-200)"/><text x="530" y="290">4. Tremie concrete</text>
+<rect x="508" y="120" width="44" height="140" fill="#fff" stroke="#5A6472"/><rect x="508" y="190" width="44" height="70" fill="#9AA3AF"/><rect x="526" y="60" width="8" height="190" fill="#F5801D"/><text x="530" y="290">4. Tremie concrete</text>
 <rect x="658" y="120" width="44" height="140" fill="#9AA3AF"/><rect x="644" y="104" width="72" height="20" fill="#03326E"/><text x="680" y="290">5. Pile and cap</text></g>
 <text x="16" y="112" font-family="Open Sans,Arial" font-size="12" fill="#5A6472">Ground level</text></svg>
 <figcaption class="fine" style="margin-top:8px">Standard sequence for a bored cast-in-situ pile. Diagram, not to scale.</figcaption></figure>'''
@@ -334,7 +334,7 @@ def project_map(p, hid='pm', show=None):
 <button type="button" aria-pressed="true" data-st="Completed"><i class="dot dot--com"></i>Completed <b>{n_com}</b></button>
 <span class="pmap__key"><i class="dot dot--case"></i>Larger dot: case study available</span></div>
 <p style="margin-top:20px"><a class="btn btn--line" href="{p.u('projects/')}">{'See all '+str(len(REG))+' projects' if show else 'Browse all projects'} {ARW}</a></p>
-<p class="fine" style="margin-top:14px">{'Photos and the glowing state follow the featured project. Grey: in progress. Navy: completed. ' if show else ''}Locations are city-level where the exact site is not recorded. Client names are hidden until approved.</p></div>
+<p class="fine" style="margin-top:14px">{'Photos and the glowing state follow the featured project. Orange: in progress. Blue: completed. ' if show else ''}Locations are city-level where the exact site is not recorded. Client names are hidden until approved.</p></div>
 <div class="pmap__stage"><div class="pmap__bar"><div class="pmap__chips" role="group" aria-label="Show projects by status">
 <button type="button" aria-pressed="true" data-st="In progress"><i class="dot dot--ong"></i>In progress <b>{n_ong}</b></button>
 <button type="button" aria-pressed="true" data-st="Completed"><i class="dot dot--com"></i>Completed <b>{n_com}</b></button></div>
@@ -376,7 +376,7 @@ def projects_index(p):
 
 <div class="mapwrap" style="margin-top:56px">
 <div><h2>Where we have worked</h2><p class="lede" style="margin-top:10px">Each dot is a project location. Dots fade when a filter excludes them. Locations are city-level where the exact site is not recorded.</p>
-<div class="legend"><span><i style="background:var(--navy)"></i>Project</span><span><i style="background:var(--accent-400)"></i>Highlighted</span></div>
+<div class="legend"><span><i style="background:var(--navy)"></i>Project</span><span><i style="background:var(--orange)"></i>Highlighted</span></div>
 <p class="fine" style="margin-top:12px">Three records have no mapped location (salt handling system packages, Amreli and Odisha bridge).</p></div>
 <div class="map"><svg viewBox="0 0 640 720" role="img" aria-label="Map of India with project locations"><path class="land" d="{land}"/>{states}<g data-dots>{dots}</g></svg></div></div>
 

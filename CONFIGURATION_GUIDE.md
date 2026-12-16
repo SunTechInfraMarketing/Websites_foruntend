@@ -129,20 +129,20 @@ define `:root` variables (the checker fails the build if it does).
 
 | Group | Examples (current value) | Controls |
 | --- | --- | --- |
-| color | navy-800 #03326e; accent-50 … 900 = steel grey from the S|S logo (accent-400 #6b7480) for highlights; cta-50 … 900 = indigo from the logo's blue (cta-400 #3c3adf), primary buttons only; neutral, green, red, yellow | Brand and status palettes. Orange removed 15 Dec 2026. On navy and photo surfaces site.css swaps accent-400 for accent-300 |
+| color | navy-800 #03326e, orange-400 #f5801d, neutral-50 … 900, green, red, yellow | Brand and status palettes |
 | semantic | surface, ink, heading, accent, cta, on-cta, link, focus, success, danger | What each colour is for; change these to re-theme |
 | typography | font-head / font-body "Manrope", font-num "Barlow Condensed", fw-regular 400, fw-semibold 600, fw-bold 700, fw-h2 750, fw-extrabold 800, lh-body 1.6, lh-h1 1.1, lh-h2 1.15, lh-h3 1.25 | Fonts, weights and line heights site-wide |
 | spacing | space-2 8px … space-12 48px; f1–f6 8/13/21/34/55/89px; sec-y, sec-y-tight, gap-split, gap-grid | Spacing scale and section rhythm |
 | layout | wrap 1240px, gut 20px | Max content width and side gutter |
 | radius | radius-0, radius-md 8px, radius-pill 999px | Corner radii |
-| aliases | navy, head, body, r … | Older names kept so existing components keep working; they point at the tokens above |
+| aliases | navy, orange, head, body, r … | Older names kept so existing components keep working; they point at the tokens above |
 
 `responsive_overrides` sets the gutter to 32px from 640px and 40px from 1000px.
 `breakpoints` (sm 640, md 720, lg 960, xl 1025, xxl 1280, plus legacy 860/900/1000/1100) and
 `aspect_ratios` are reference values: CSS media queries cannot read variables, so the checker warns
 about any media query width not on this list.
 
-Verified 15 Dec 2026: changing the accent colour, font-head/font-body and wrap in this file changed the CTA
+Verified 15 Dec 2026: changing orange-400, font-head/font-body and wrap in this file changed the CTA
 colour, every heading, body and menu font, and the content width on all seven main sections.
 
 ## config/contracts/forms.schema.json
